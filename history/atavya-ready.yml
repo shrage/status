@@ -1,7 +1,7 @@
 url: https://app.atavya.com/readyz
-status: up
-code: 200
-responseTime: 747
-lastUpdated: 2026-12-15T23:05:05.923Z
+status: down
+code: 502
+responseTime: 287
+lastUpdated: 2026-12-16T17:16:39.754Z
 startTime: 2026-04-27T17:32:00.809Z
 generator: Upptime <https://github.com/upptime/upptime>
