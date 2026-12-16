@@ -47,17 +47,17 @@
     "url": "https://app.atavya.com/readyz",
     "icon": "https://icons.duckduckgo.com/ip3/app.atavya.com.ico",
     "slug": "atavya-ready",
-    "status": "up",
-    "uptime": "99.40%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "99.41%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "97.75%",
-    "uptimeYear": "99.40%",
-    "time": 532,
-    "timeDay": 747,
-    "timeWeek": 350,
+    "uptimeYear": "99.41%",
+    "time": 529,
+    "timeDay": 517,
+    "timeWeek": 342,
     "timeMonth": 274,
-    "timeYear": 532,
+    "timeYear": 529,
     "dailyMinutesDown": {
       "2026-05-06": 109,
       "2026-05-21": 581,
@@ -67,7 +67,8 @@
       "2026-06-10": 42,
       "2026-06-15": 51,
       "2026-12-07": 857,
-      "2026-12-06": 130
+      "2026-12-06": 130,
+      "2026-12-16": 0
     }
   },
   {
