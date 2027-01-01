@@ -1,7 +1,7 @@
 url: https://ploiny.com/api/readyz?probe=pi02-postgres
 status: up
 code: 200
-responseTime: 275
-lastUpdated: 2026-12-31T23:04:15.384Z
+responseTime: 221
+lastUpdated: 2027-01-01T23:03:41.147Z
 startTime: 2026-11-22T05:45:23.219Z
 generator: Upptime <https://github.com/upptime/upptime>
